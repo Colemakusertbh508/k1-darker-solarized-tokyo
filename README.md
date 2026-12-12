@@ -8,3 +8,4 @@ PHOTOS OF IT'S LOOK!
 
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/9ac12251-69f3-43b8-81ba-f5ff063db3c5" />
 
+<img width="259" height="218" alt="image" src="https://github.com/user-attachments/assets/e65cc3a0-c25c-4355-b48d-484c85374fa0" />
